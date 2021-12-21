@@ -48,7 +48,20 @@ const audioPlay = async url => {
 
   console.log(binDecoder)
   source.start()
+
+  // let gyroscope = new Gyroscope({frequency: 60})
+
+  // gyroscope.addEventListener('reading', e => {
+  //   console.log("Angular velocity along the X-axis " + gyroscope.x)
+  //   console.log("Angular velocity along the Y-axis " + gyroscope.y)
+  //   console.log("Angular velocity along the Z-axis " + gyroscope.z)
+  // })
+  // gyroscope.start()
+
 }
+
 
 document.querySelector('#play').onclick = () =>
   audioPlay('https://storage.yandexcloud.net/cdn.tochkadostupa.spb.ru/the_sociophobic/%D0%94%D0%BE%D1%82%D1%8F%D1%82%D1%80/test.wav')
+
+initGyroscope()

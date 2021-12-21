@@ -1,0 +1,13 @@
+{
+  "dependencies": {
+    "dgram": "^1.0.1",
+    "node-osc": "^6.1.11",
+    "osc-js": "^2.2.0",
+    "typescript": "^4.5.2"
+  },
+  "name": "OSC",
+  "version": "1.0.0",
+  "main": "app.js",
+  "license": "MIT",
+  "private": false
+}
